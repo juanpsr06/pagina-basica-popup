@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú Adaptable con Popup</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="menu">
+      <button id="btn-hamburguesa" class="hamburguesa" aria-label="Abrir menú">&#9776;</button>
+      <div id="enlaces-menu" class="enlaces-menu">
+        <button class="btn-menu" data-titulo="Inicio" data-texto="Bienvenido a la sección principal.">Inicio</button>
+        <button class="btn-menu" data-titulo="Servicios" data-texto="Aquí mostramos lo que ofrecemos.">Servicios</button>
+        <button class="btn-menu" data-titulo="Contacto" data-texto="Déjanos tus datos y te responderemos pronto." data-tipo="contacto">Cont@cto</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    <h1>Mi página web</h1>
+    <p>Reduce el ancho de la ventana del navegador para ver el <strong>menú hamburguesa</strong> en acción.</p>
+  </main>
+
+  <!-- Ventana emergente (Popup) -->
+  <div id="modal" class="modal oculto">
+    <div class="modal-contenido">
+      <button id="cerrar-modal" class="btn-cerrar">&times;</button>
+      <h2 id="modal-titulo">Título</h2>
+      <p id="modal-texto">Contenido del mensaje.</p>
+
+      <form id="form-contacto" class="formulario oculto">
+        <input type="text" id="nombre" placeholder="Tu nombre" required />
+        <input type="email" id="correo" placeholder="Tu correo electrónico" required />
+        <textarea id="mensaje-usuario" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+        <button type="submit" class="btn-enviar">Enviar mensaje</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
