@@ -1,7 +1,7 @@
 /* Estilos generales */
 body {
   font-family: Arial, sans-serif;
-  background-color: #f4f6f8;
+  background-color: #e5e7eb;
   color: #1f2937;
   margin: 0;
 }
@@ -62,13 +62,14 @@ body {
   margin-top: 2.5rem;
 }
 
-/* Estilo individual de cada tarjeta */
+/* Tarjetas de servicios con tono crema/gris muy tenue */
 .tarjeta {
-  background: #ffffff;
+  background: #f8fafc; /* Tono hielo suave que no encandila */
   padding: 1.8rem;
   border-radius: 8px;
   text-align: left;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  border: 1px solid #cbd5e1;/* Borde sutil para definir el cuadro */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -111,7 +112,7 @@ body {
 }
 
 .modal-contenido {
-  background: #ffffff;
+  background: #f8fafc;
   padding: 2rem;
   border-radius: 8px;
   width: 90%;
