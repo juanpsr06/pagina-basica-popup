@@ -1,7 +1,7 @@
 /* Estilos generales */
 body {
   font-family: Arial, sans-serif;
-  background-color: #e5e7eb;
+  background-color: #cbd5e1;
   color: #1f2937;
   margin: 0;
 }
@@ -64,7 +64,7 @@ body {
 
 /* Tarjetas de servicios con tono crema/gris muy tenue */
 .tarjeta {
-  background: #f8fafc; /* Tono hielo suave que no encandila */
+  background: #e2e8f0; /* Tono hielo suave que no encandila */
   padding: 1.8rem;
   border-radius: 8px;
   text-align: left;
@@ -74,6 +74,7 @@ body {
 }
 
 .tarjeta:hover {
+  background-color: #d8e1eb;
   transform: translateY(-4px);
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
 }
